@@ -46,6 +46,12 @@ O frontend foi desenvolvido utilizando React Native e Expo. A aplicação realiz
 - Backend: https://github.com/Estevaoti/backend-controle-despesas
 - API hospedada: https://backend-controle-despesas.onrender.com/despesas
 
+ ## Demonstração do aplicativo
+
+Acesse o aplicativo diretamente pelo Expo Snack:
+
+https://snack.expo.dev/@estevaoti/meu-controle-financeiro
+
 ## Autor
 
 Estevão
